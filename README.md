@@ -48,6 +48,7 @@ An Excel-based practical project covering:
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Add Your LinkedIn Profile URL]
+- LinkedIn: www.linkedin.com/in/safuannabid
+
 - GitHub: https://github.com/safuannabid005-tech
 
